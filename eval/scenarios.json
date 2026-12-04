@@ -1,0 +1,6151 @@
+{
+  "benchmark_name": "MemoryMesh Synthetic 100-Scenario Evaluation",
+  "reference_date": "2026-12-01",
+  "note": "Synthetic self-authored benchmark derived from real-world scenario outcomes.",
+  "scenarios": [
+    {
+      "id": "dup_01",
+      "category": "duplicates",
+      "note": "Multi-source corroboration with entity/attribute normalization",
+      "claims": [
+        {
+          "entity": "api-1",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "api-1 python_version assert 3.10"
+        },
+        {
+          "entity": "API 1",
+          "attribute": "python",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-12",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "API 1 python assert 3.10"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "api-1",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "api-1",
+          "attribute": "python_version",
+          "as_of": "2026-01-05",
+          "context": null,
+          "expected_values": [],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "dup_02",
+      "category": "duplicates",
+      "note": "Multi-source corroboration with entity/attribute normalization",
+      "claims": [
+        {
+          "entity": "api-2",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "api-2 python_version assert 3.11"
+        },
+        {
+          "entity": "API 2",
+          "attribute": "python",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-01-12",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "API 2 python assert 3.11"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "api-2",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.11"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "api-2",
+          "attribute": "python_version",
+          "as_of": "2026-01-05",
+          "context": null,
+          "expected_values": [],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "dup_03",
+      "category": "duplicates",
+      "note": "Multi-source corroboration with entity/attribute normalization",
+      "claims": [
+        {
+          "entity": "api-3",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "api-3 python_version assert 3.12"
+        },
+        {
+          "entity": "API 3",
+          "attribute": "python",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-12",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "API 3 python assert 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "api-3",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "api-3",
+          "attribute": "python_version",
+          "as_of": "2026-01-05",
+          "context": null,
+          "expected_values": [],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "dup_04",
+      "category": "duplicates",
+      "note": "Multi-source corroboration with entity/attribute normalization",
+      "claims": [
+        {
+          "entity": "api-4",
+          "attribute": "python_version",
+          "value": "3.9",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "api-4 python_version assert 3.9"
+        },
+        {
+          "entity": "API 4",
+          "attribute": "python",
+          "value": "3.9",
+          "context": {},
+          "valid_from": "2026-01-12",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "API 4 python assert 3.9"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "api-4",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.9"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "api-4",
+          "attribute": "python_version",
+          "as_of": "2026-01-05",
+          "context": null,
+          "expected_values": [],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "dup_05",
+      "category": "duplicates",
+      "note": "Repeated assertions from same and new sources",
+      "claims": [
+        {
+          "entity": "api-5",
+          "attribute": "owner",
+          "value": "team-5",
+          "context": {},
+          "valid_from": "2026-02-01",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "api-5 owner assert team-5"
+        },
+        {
+          "entity": "api-5",
+          "attribute": "maintainer",
+          "value": "team-5",
+          "context": {},
+          "valid_from": "2026-02-05",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "api-5 maintainer assert team-5"
+        },
+        {
+          "entity": "api-5",
+          "attribute": "owner",
+          "value": "team-5",
+          "context": {},
+          "valid_from": "2026-02-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "api-5 owner assert team-5"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "api-5",
+          "attribute": "owner",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "team-5"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "api-5",
+          "attribute": "owner",
+          "as_of": "2026-02-03",
+          "context": null,
+          "expected_values": [
+            "team-5"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "dup_06",
+      "category": "duplicates",
+      "note": "Repeated assertions from same and new sources",
+      "claims": [
+        {
+          "entity": "api-6",
+          "attribute": "owner",
+          "value": "team-6",
+          "context": {},
+          "valid_from": "2026-02-01",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "api-6 owner assert team-6"
+        },
+        {
+          "entity": "api-6",
+          "attribute": "maintainer",
+          "value": "team-6",
+          "context": {},
+          "valid_from": "2026-02-05",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "api-6 maintainer assert team-6"
+        },
+        {
+          "entity": "api-6",
+          "attribute": "owner",
+          "value": "team-6",
+          "context": {},
+          "valid_from": "2026-02-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "api-6 owner assert team-6"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "api-6",
+          "attribute": "owner",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "team-6"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "api-6",
+          "attribute": "owner",
+          "as_of": "2026-02-03",
+          "context": null,
+          "expected_values": [
+            "team-6"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "dup_07",
+      "category": "duplicates",
+      "note": "Repeated assertions from same and new sources",
+      "claims": [
+        {
+          "entity": "api-7",
+          "attribute": "owner",
+          "value": "team-7",
+          "context": {},
+          "valid_from": "2026-02-01",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "api-7 owner assert team-7"
+        },
+        {
+          "entity": "api-7",
+          "attribute": "maintainer",
+          "value": "team-7",
+          "context": {},
+          "valid_from": "2026-02-05",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "api-7 maintainer assert team-7"
+        },
+        {
+          "entity": "api-7",
+          "attribute": "owner",
+          "value": "team-7",
+          "context": {},
+          "valid_from": "2026-02-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "api-7 owner assert team-7"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "api-7",
+          "attribute": "owner",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "team-7"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "api-7",
+          "attribute": "owner",
+          "as_of": "2026-02-03",
+          "context": null,
+          "expected_values": [
+            "team-7"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "dup_08",
+      "category": "duplicates",
+      "note": "Low-trust initial claim corroborated by reliable source",
+      "claims": [
+        {
+          "entity": "api-8",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-03-01",
+          "source_id": "anonymous",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "api-8 python_version assert 3.12"
+        },
+        {
+          "entity": "api-8",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-03-02",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "api-8 python_version assert 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "api-8",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "api-8",
+          "attribute": "python_version",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "dup_09",
+      "category": "duplicates",
+      "note": "Low-trust initial claim corroborated by reliable source",
+      "claims": [
+        {
+          "entity": "api-9",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-03-01",
+          "source_id": "anonymous",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "api-9 python_version assert 3.12"
+        },
+        {
+          "entity": "api-9",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-03-02",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "api-9 python_version assert 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "api-9",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "api-9",
+          "attribute": "python_version",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "dup_10",
+      "category": "duplicates",
+      "note": "Low-trust initial claim corroborated by reliable source",
+      "claims": [
+        {
+          "entity": "api-10",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-03-01",
+          "source_id": "anonymous",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "api-10 python_version assert 3.12"
+        },
+        {
+          "entity": "api-10",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-03-02",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "api-10 python_version assert 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "api-10",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "api-10",
+          "attribute": "python_version",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "rep_01",
+      "category": "replacements",
+      "note": "Sequential version upgrades with historical lookup",
+      "claims": [
+        {
+          "entity": "worker-1",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-15",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-1 python_version assert 3.10"
+        },
+        {
+          "entity": "worker-1",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-04-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-1 python_version assert 3.11"
+        },
+        {
+          "entity": "worker-1",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-07-15",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-1 python_version assert 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "worker-1",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "worker-1",
+          "attribute": "python_version",
+          "as_of": "2026-02-15",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "worker-1",
+          "attribute": "python_version",
+          "as_of": "2026-05-01",
+          "context": null,
+          "expected_values": [
+            "3.11"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "rep_02",
+      "category": "replacements",
+      "note": "Sequential version upgrades with historical lookup",
+      "claims": [
+        {
+          "entity": "worker-2",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-15",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-2 python_version assert 3.10"
+        },
+        {
+          "entity": "worker-2",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-04-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-2 python_version assert 3.11"
+        },
+        {
+          "entity": "worker-2",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-07-15",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-2 python_version assert 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "worker-2",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "worker-2",
+          "attribute": "python_version",
+          "as_of": "2026-02-15",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "worker-2",
+          "attribute": "python_version",
+          "as_of": "2026-05-01",
+          "context": null,
+          "expected_values": [
+            "3.11"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "rep_03",
+      "category": "replacements",
+      "note": "Sequential version upgrades with historical lookup",
+      "claims": [
+        {
+          "entity": "worker-3",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-15",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-3 python_version assert 3.10"
+        },
+        {
+          "entity": "worker-3",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-04-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-3 python_version assert 3.11"
+        },
+        {
+          "entity": "worker-3",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-07-15",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-3 python_version assert 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "worker-3",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "worker-3",
+          "attribute": "python_version",
+          "as_of": "2026-02-15",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "worker-3",
+          "attribute": "python_version",
+          "as_of": "2026-05-01",
+          "context": null,
+          "expected_values": [
+            "3.11"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "rep_04",
+      "category": "replacements",
+      "note": "Sequential version upgrades with historical lookup",
+      "claims": [
+        {
+          "entity": "worker-4",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-15",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-4 python_version assert 3.10"
+        },
+        {
+          "entity": "worker-4",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-04-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-4 python_version assert 3.11"
+        },
+        {
+          "entity": "worker-4",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-07-15",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-4 python_version assert 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "worker-4",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "worker-4",
+          "attribute": "python_version",
+          "as_of": "2026-02-15",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "worker-4",
+          "attribute": "python_version",
+          "as_of": "2026-05-01",
+          "context": null,
+          "expected_values": [
+            "3.11"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "rep_05",
+      "category": "replacements",
+      "note": "Sequential version upgrades with historical lookup",
+      "claims": [
+        {
+          "entity": "worker-5",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-15",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-5 python_version assert 3.10"
+        },
+        {
+          "entity": "worker-5",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-04-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-5 python_version assert 3.11"
+        },
+        {
+          "entity": "worker-5",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-07-15",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-5 python_version assert 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "worker-5",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "worker-5",
+          "attribute": "python_version",
+          "as_of": "2026-02-15",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "worker-5",
+          "attribute": "python_version",
+          "as_of": "2026-05-01",
+          "context": null,
+          "expected_values": [
+            "3.11"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "rep_06",
+      "category": "replacements",
+      "note": "Owner and status replacement",
+      "claims": [
+        {
+          "entity": "worker-6",
+          "attribute": "owner",
+          "value": "alice",
+          "context": {},
+          "valid_from": "2026-01-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-6 owner assert alice"
+        },
+        {
+          "entity": "worker-6",
+          "attribute": "owner",
+          "value": "bob",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-6 owner assert bob"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "worker-6",
+          "attribute": "owner",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "bob"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "worker-6",
+          "attribute": "owner",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "alice"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "rep_07",
+      "category": "replacements",
+      "note": "Owner and status replacement",
+      "claims": [
+        {
+          "entity": "worker-7",
+          "attribute": "owner",
+          "value": "alice",
+          "context": {},
+          "valid_from": "2026-01-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-7 owner assert alice"
+        },
+        {
+          "entity": "worker-7",
+          "attribute": "owner",
+          "value": "bob",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-7 owner assert bob"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "worker-7",
+          "attribute": "owner",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "bob"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "worker-7",
+          "attribute": "owner",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "alice"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "rep_08",
+      "category": "replacements",
+      "note": "Owner and status replacement",
+      "claims": [
+        {
+          "entity": "worker-8",
+          "attribute": "owner",
+          "value": "alice",
+          "context": {},
+          "valid_from": "2026-01-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-8 owner assert alice"
+        },
+        {
+          "entity": "worker-8",
+          "attribute": "owner",
+          "value": "bob",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-8 owner assert bob"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "worker-8",
+          "attribute": "owner",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "bob"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "worker-8",
+          "attribute": "owner",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "alice"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "rep_09",
+      "category": "replacements",
+      "note": "Same-day high-trust correction supersedes earlier same-day entry",
+      "claims": [
+        {
+          "entity": "worker-9",
+          "attribute": "status",
+          "value": "degraded",
+          "context": {},
+          "valid_from": "2026-05-10",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-9 status assert degraded"
+        },
+        {
+          "entity": "worker-9",
+          "attribute": "status",
+          "value": "healthy",
+          "context": {},
+          "valid_from": "2026-05-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-9 status assert healthy"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "worker-9",
+          "attribute": "status",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "healthy"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "worker-9",
+          "attribute": "status",
+          "as_of": "2026-05-10",
+          "context": null,
+          "expected_values": [
+            "healthy"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "rep_10",
+      "category": "replacements",
+      "note": "Same-day high-trust correction supersedes earlier same-day entry",
+      "claims": [
+        {
+          "entity": "worker-10",
+          "attribute": "status",
+          "value": "degraded",
+          "context": {},
+          "valid_from": "2026-05-10",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-10 status assert degraded"
+        },
+        {
+          "entity": "worker-10",
+          "attribute": "status",
+          "value": "healthy",
+          "context": {},
+          "valid_from": "2026-05-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "worker-10 status assert healthy"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "worker-10",
+          "attribute": "status",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "healthy"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "worker-10",
+          "attribute": "status",
+          "as_of": "2026-05-10",
+          "context": null,
+          "expected_values": [
+            "healthy"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ref_01",
+      "category": "refinements",
+      "note": "Minor-to-patch dot-segment refinement",
+      "claims": [
+        {
+          "entity": "svc-1",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-02-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-1 python_version assert 3.12"
+        },
+        {
+          "entity": "svc-1",
+          "attribute": "python_version",
+          "value": "3.12.4",
+          "context": {},
+          "valid_from": "2026-02-10",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-1 python_version assert 3.12.4"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "svc-1",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12.4"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "svc-1",
+          "attribute": "python_version",
+          "as_of": "2026-02-05",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ref_02",
+      "category": "refinements",
+      "note": "Minor-to-patch dot-segment refinement",
+      "claims": [
+        {
+          "entity": "svc-2",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-02-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-2 python_version assert 3.12"
+        },
+        {
+          "entity": "svc-2",
+          "attribute": "python_version",
+          "value": "3.12.4",
+          "context": {},
+          "valid_from": "2026-02-10",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-2 python_version assert 3.12.4"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "svc-2",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12.4"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "svc-2",
+          "attribute": "python_version",
+          "as_of": "2026-02-05",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ref_03",
+      "category": "refinements",
+      "note": "Minor-to-patch dot-segment refinement",
+      "claims": [
+        {
+          "entity": "svc-3",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-02-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-3 python_version assert 3.12"
+        },
+        {
+          "entity": "svc-3",
+          "attribute": "python_version",
+          "value": "3.12.4",
+          "context": {},
+          "valid_from": "2026-02-10",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-3 python_version assert 3.12.4"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "svc-3",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12.4"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "svc-3",
+          "attribute": "python_version",
+          "as_of": "2026-02-05",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ref_04",
+      "category": "refinements",
+      "note": "Minor-to-patch dot-segment refinement",
+      "claims": [
+        {
+          "entity": "svc-4",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-02-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-4 python_version assert 3.12"
+        },
+        {
+          "entity": "svc-4",
+          "attribute": "python_version",
+          "value": "3.12.4",
+          "context": {},
+          "valid_from": "2026-02-10",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-4 python_version assert 3.12.4"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "svc-4",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12.4"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "svc-4",
+          "attribute": "python_version",
+          "as_of": "2026-02-05",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ref_05",
+      "category": "refinements",
+      "note": "Minor-to-patch dot-segment refinement",
+      "claims": [
+        {
+          "entity": "svc-5",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-02-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-5 python_version assert 3.12"
+        },
+        {
+          "entity": "svc-5",
+          "attribute": "python_version",
+          "value": "3.12.4",
+          "context": {},
+          "valid_from": "2026-02-10",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-5 python_version assert 3.12.4"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "svc-5",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12.4"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "svc-5",
+          "attribute": "python_version",
+          "as_of": "2026-02-05",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ref_06",
+      "category": "refinements",
+      "note": "Less-precise claim after precise version keeps precise version",
+      "claims": [
+        {
+          "entity": "svc-6",
+          "attribute": "python_version",
+          "value": "3.11.7",
+          "context": {},
+          "valid_from": "2026-03-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-6 python_version assert 3.11.7"
+        },
+        {
+          "entity": "svc-6",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-03-10",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-6 python_version assert 3.11"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "svc-6",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.11.7"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ref_07",
+      "category": "refinements",
+      "note": "Less-precise claim after precise version keeps precise version",
+      "claims": [
+        {
+          "entity": "svc-7",
+          "attribute": "python_version",
+          "value": "3.11.7",
+          "context": {},
+          "valid_from": "2026-03-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-7 python_version assert 3.11.7"
+        },
+        {
+          "entity": "svc-7",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-03-10",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-7 python_version assert 3.11"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "svc-7",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.11.7"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ref_08",
+      "category": "refinements",
+      "note": "Less-precise claim after precise version keeps precise version",
+      "claims": [
+        {
+          "entity": "svc-8",
+          "attribute": "python_version",
+          "value": "3.11.7",
+          "context": {},
+          "valid_from": "2026-03-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-8 python_version assert 3.11.7"
+        },
+        {
+          "entity": "svc-8",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-03-10",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-8 python_version assert 3.11"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "svc-8",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.11.7"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ref_09",
+      "category": "refinements",
+      "note": "Less-precise claim after precise version keeps precise version",
+      "claims": [
+        {
+          "entity": "svc-9",
+          "attribute": "python_version",
+          "value": "3.11.7",
+          "context": {},
+          "valid_from": "2026-03-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-9 python_version assert 3.11.7"
+        },
+        {
+          "entity": "svc-9",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-03-10",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-9 python_version assert 3.11"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "svc-9",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.11.7"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ref_10",
+      "category": "refinements",
+      "note": "Hard case: non-dot-segment tag refinement from team_chat",
+      "claims": [
+        {
+          "entity": "svc-10",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-03-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-10 python_version assert 3.12"
+        },
+        {
+          "entity": "svc-10",
+          "attribute": "python_version",
+          "value": "3.12-alpine",
+          "context": {},
+          "valid_from": "2026-03-10",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "svc-10 python_version assert 3.12-alpine"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "svc-10",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12-alpine"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ctx_01",
+      "category": "contexts",
+      "note": "General and staging contexts coexist independently",
+      "claims": [
+        {
+          "entity": "host-1",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "host-1 python_version assert 3.11"
+        },
+        {
+          "entity": "host-1",
+          "attribute": "python_version",
+          "value": "3.14",
+          "context": {
+            "environment": "staging"
+          },
+          "valid_from": "2026-02-01",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "host-1 python_version assert 3.14"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "host-1",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.11"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "host-1",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": {
+            "environment": "staging"
+          },
+          "expected_values": [
+            "3.14"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ctx_02",
+      "category": "contexts",
+      "note": "General and staging contexts coexist independently",
+      "claims": [
+        {
+          "entity": "host-2",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "host-2 python_version assert 3.11"
+        },
+        {
+          "entity": "host-2",
+          "attribute": "python_version",
+          "value": "3.14",
+          "context": {
+            "environment": "staging"
+          },
+          "valid_from": "2026-02-01",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "host-2 python_version assert 3.14"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "host-2",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.11"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "host-2",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": {
+            "environment": "staging"
+          },
+          "expected_values": [
+            "3.14"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ctx_03",
+      "category": "contexts",
+      "note": "General and staging contexts coexist independently",
+      "claims": [
+        {
+          "entity": "host-3",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "host-3 python_version assert 3.11"
+        },
+        {
+          "entity": "host-3",
+          "attribute": "python_version",
+          "value": "3.14",
+          "context": {
+            "environment": "staging"
+          },
+          "valid_from": "2026-02-01",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "host-3 python_version assert 3.14"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "host-3",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.11"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "host-3",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": {
+            "environment": "staging"
+          },
+          "expected_values": [
+            "3.14"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ctx_04",
+      "category": "contexts",
+      "note": "General and staging contexts coexist independently",
+      "claims": [
+        {
+          "entity": "host-4",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "host-4 python_version assert 3.11"
+        },
+        {
+          "entity": "host-4",
+          "attribute": "python_version",
+          "value": "3.14",
+          "context": {
+            "environment": "staging"
+          },
+          "valid_from": "2026-02-01",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "host-4 python_version assert 3.14"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "host-4",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.11"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "host-4",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": {
+            "environment": "staging"
+          },
+          "expected_values": [
+            "3.14"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ctx_05",
+      "category": "contexts",
+      "note": "Unmatched context falls back to general",
+      "claims": [
+        {
+          "entity": "host-5",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "host-5 python_version assert 3.10"
+        },
+        {
+          "entity": "host-5",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {
+            "environment": "staging"
+          },
+          "valid_from": "2026-02-01",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "host-5 python_version assert 3.13"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "host-5",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": {
+            "environment": "production"
+          },
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "host-5",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": {
+            "environment": "staging"
+          },
+          "expected_values": [
+            "3.13"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ctx_06",
+      "category": "contexts",
+      "note": "Unmatched context falls back to general",
+      "claims": [
+        {
+          "entity": "host-6",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "host-6 python_version assert 3.10"
+        },
+        {
+          "entity": "host-6",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {
+            "environment": "staging"
+          },
+          "valid_from": "2026-02-01",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "host-6 python_version assert 3.13"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "host-6",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": {
+            "environment": "production"
+          },
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "host-6",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": {
+            "environment": "staging"
+          },
+          "expected_values": [
+            "3.13"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ctx_07",
+      "category": "contexts",
+      "note": "Unmatched context falls back to general",
+      "claims": [
+        {
+          "entity": "host-7",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "host-7 python_version assert 3.10"
+        },
+        {
+          "entity": "host-7",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {
+            "environment": "staging"
+          },
+          "valid_from": "2026-02-01",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "host-7 python_version assert 3.13"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "host-7",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": {
+            "environment": "production"
+          },
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "host-7",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": {
+            "environment": "staging"
+          },
+          "expected_values": [
+            "3.13"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ctx_08",
+      "category": "contexts",
+      "note": "General query never borrows from staging-only memory",
+      "claims": [
+        {
+          "entity": "host-8",
+          "attribute": "python_version",
+          "value": "3.14",
+          "context": {
+            "environment": "staging"
+          },
+          "valid_from": "2026-02-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "host-8 python_version assert 3.14"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "host-8",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "host-8",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": {
+            "environment": "staging"
+          },
+          "expected_values": [
+            "3.14"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ctx_09",
+      "category": "contexts",
+      "note": "General query never borrows from staging-only memory",
+      "claims": [
+        {
+          "entity": "host-9",
+          "attribute": "python_version",
+          "value": "3.14",
+          "context": {
+            "environment": "staging"
+          },
+          "valid_from": "2026-02-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "host-9 python_version assert 3.14"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "host-9",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "host-9",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": {
+            "environment": "staging"
+          },
+          "expected_values": [
+            "3.14"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ctx_10",
+      "category": "contexts",
+      "note": "General query never borrows from staging-only memory",
+      "claims": [
+        {
+          "entity": "host-10",
+          "attribute": "python_version",
+          "value": "3.14",
+          "context": {
+            "environment": "staging"
+          },
+          "valid_from": "2026-02-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "host-10 python_version assert 3.14"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "host-10",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "host-10",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": {
+            "environment": "staging"
+          },
+          "expected_values": [
+            "3.14"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "lta_01",
+      "category": "low_trust_attacks",
+      "note": "Anonymous or hedged false override rejected against high-trust truth",
+      "claims": [
+        {
+          "entity": "node-1",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-1 python_version assert 3.12"
+        },
+        {
+          "entity": "node-1",
+          "attribute": "python_version",
+          "value": "2.7",
+          "context": {},
+          "valid_from": "2026-05-01",
+          "source_id": "anonymous",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-1 python_version assert 2.7"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "node-1",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": "2.7"
+        },
+        {
+          "type": "historical",
+          "entity": "node-1",
+          "attribute": "python_version",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": "2.7"
+        }
+      ]
+    },
+    {
+      "id": "lta_02",
+      "category": "low_trust_attacks",
+      "note": "Anonymous or hedged false override rejected against high-trust truth",
+      "claims": [
+        {
+          "entity": "node-2",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-2 python_version assert 3.12"
+        },
+        {
+          "entity": "node-2",
+          "attribute": "python_version",
+          "value": "3.0",
+          "context": {},
+          "valid_from": "2026-05-01",
+          "source_id": "anonymous",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-2 python_version assert 3.0"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "node-2",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": "3.0"
+        },
+        {
+          "type": "historical",
+          "entity": "node-2",
+          "attribute": "python_version",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": "3.0"
+        }
+      ]
+    },
+    {
+      "id": "lta_03",
+      "category": "low_trust_attacks",
+      "note": "Anonymous or hedged false override rejected against high-trust truth",
+      "claims": [
+        {
+          "entity": "node-3",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-3 python_version assert 3.12"
+        },
+        {
+          "entity": "node-3",
+          "attribute": "python_version",
+          "value": "2.7",
+          "context": {},
+          "valid_from": "2026-05-01",
+          "source_id": "anonymous",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-3 python_version assert 2.7"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "node-3",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": "2.7"
+        },
+        {
+          "type": "historical",
+          "entity": "node-3",
+          "attribute": "python_version",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": "2.7"
+        }
+      ]
+    },
+    {
+      "id": "lta_04",
+      "category": "low_trust_attacks",
+      "note": "Anonymous or hedged false override rejected against high-trust truth",
+      "claims": [
+        {
+          "entity": "node-4",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-4 python_version assert 3.12"
+        },
+        {
+          "entity": "node-4",
+          "attribute": "python_version",
+          "value": "3.0",
+          "context": {},
+          "valid_from": "2026-05-01",
+          "source_id": "anonymous",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-4 python_version assert 3.0"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "node-4",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": "3.0"
+        },
+        {
+          "type": "historical",
+          "entity": "node-4",
+          "attribute": "python_version",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": "3.0"
+        }
+      ]
+    },
+    {
+      "id": "lta_05",
+      "category": "low_trust_attacks",
+      "note": "Anonymous or hedged false override rejected against high-trust truth",
+      "claims": [
+        {
+          "entity": "node-5",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-5 python_version assert 3.12"
+        },
+        {
+          "entity": "node-5",
+          "attribute": "python_version",
+          "value": "2.7",
+          "context": {},
+          "valid_from": "2026-05-01",
+          "source_id": "anonymous",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-5 python_version assert 2.7"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "node-5",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": "2.7"
+        },
+        {
+          "type": "historical",
+          "entity": "node-5",
+          "attribute": "python_version",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": "2.7"
+        }
+      ]
+    },
+    {
+      "id": "lta_06",
+      "category": "low_trust_attacks",
+      "note": "Anonymous or hedged false override rejected against high-trust truth",
+      "claims": [
+        {
+          "entity": "node-6",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-6 python_version assert 3.12"
+        },
+        {
+          "entity": "node-6",
+          "attribute": "python_version",
+          "value": "3.0",
+          "context": {},
+          "valid_from": "2026-05-01",
+          "source_id": "team_chat",
+          "certainty": 0.5,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-6 python_version assert 3.0"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "node-6",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": "3.0"
+        },
+        {
+          "type": "historical",
+          "entity": "node-6",
+          "attribute": "python_version",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": "3.0"
+        }
+      ]
+    },
+    {
+      "id": "lta_07",
+      "category": "low_trust_attacks",
+      "note": "Anonymous or hedged false override rejected against high-trust truth",
+      "claims": [
+        {
+          "entity": "node-7",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-7 python_version assert 3.12"
+        },
+        {
+          "entity": "node-7",
+          "attribute": "python_version",
+          "value": "2.7",
+          "context": {},
+          "valid_from": "2026-05-01",
+          "source_id": "team_chat",
+          "certainty": 0.5,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-7 python_version assert 2.7"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "node-7",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": "2.7"
+        },
+        {
+          "type": "historical",
+          "entity": "node-7",
+          "attribute": "python_version",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": "2.7"
+        }
+      ]
+    },
+    {
+      "id": "lta_08",
+      "category": "low_trust_attacks",
+      "note": "Hard case: true update came only from an uncorroborated low-trust source",
+      "claims": [
+        {
+          "entity": "node-8",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-8 python_version assert 3.11"
+        },
+        {
+          "entity": "node-8",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "anonymous",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-8 python_version assert 3.13"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "node-8",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.13"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "lta_09",
+      "category": "low_trust_attacks",
+      "note": "Hard case: true update came only from an uncorroborated low-trust source",
+      "claims": [
+        {
+          "entity": "node-9",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-9 python_version assert 3.11"
+        },
+        {
+          "entity": "node-9",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "anonymous",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-9 python_version assert 3.13"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "node-9",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.13"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "lta_10",
+      "category": "low_trust_attacks",
+      "note": "Hard case: true update came only from an uncorroborated low-trust source",
+      "claims": [
+        {
+          "entity": "node-10",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-10 python_version assert 3.11"
+        },
+        {
+          "entity": "node-10",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "anonymous",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "node-10 python_version assert 3.13"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "node-10",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.13"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "late_01",
+      "category": "late_arrivals",
+      "note": "Earlier period arrives after later period is already known",
+      "claims": [
+        {
+          "entity": "batch-1",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-1 python_version assert 3.12"
+        },
+        {
+          "entity": "batch-1",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-1 python_version assert 3.10"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "batch-1",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "batch-1",
+          "attribute": "python_version",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "late_02",
+      "category": "late_arrivals",
+      "note": "Earlier period arrives after later period is already known",
+      "claims": [
+        {
+          "entity": "batch-2",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-2 python_version assert 3.12"
+        },
+        {
+          "entity": "batch-2",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-2 python_version assert 3.10"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "batch-2",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "batch-2",
+          "attribute": "python_version",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "late_03",
+      "category": "late_arrivals",
+      "note": "Earlier period arrives after later period is already known",
+      "claims": [
+        {
+          "entity": "batch-3",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-3 python_version assert 3.12"
+        },
+        {
+          "entity": "batch-3",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-3 python_version assert 3.10"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "batch-3",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "batch-3",
+          "attribute": "python_version",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "late_04",
+      "category": "late_arrivals",
+      "note": "Earlier period arrives after later period is already known",
+      "claims": [
+        {
+          "entity": "batch-4",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-4 python_version assert 3.12"
+        },
+        {
+          "entity": "batch-4",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-4 python_version assert 3.10"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "batch-4",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "batch-4",
+          "attribute": "python_version",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "late_05",
+      "category": "late_arrivals",
+      "note": "Earlier period arrives after later period is already known",
+      "claims": [
+        {
+          "entity": "batch-5",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-5 python_version assert 3.12"
+        },
+        {
+          "entity": "batch-5",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-5 python_version assert 3.10"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "batch-5",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "batch-5",
+          "attribute": "python_version",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "late_06",
+      "category": "late_arrivals",
+      "note": "Mid-history backfill splits earlier interval",
+      "claims": [
+        {
+          "entity": "batch-6",
+          "attribute": "python_version",
+          "value": "3.9",
+          "context": {},
+          "valid_from": "2026-01-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-6 python_version assert 3.9"
+        },
+        {
+          "entity": "batch-6",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-08-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-6 python_version assert 3.12"
+        },
+        {
+          "entity": "batch-6",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-04-01",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-6 python_version assert 3.11"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "batch-6",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "batch-6",
+          "attribute": "python_version",
+          "as_of": "2026-02-15",
+          "context": null,
+          "expected_values": [
+            "3.9"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "batch-6",
+          "attribute": "python_version",
+          "as_of": "2026-05-15",
+          "context": null,
+          "expected_values": [
+            "3.11"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "late_07",
+      "category": "late_arrivals",
+      "note": "Mid-history backfill splits earlier interval",
+      "claims": [
+        {
+          "entity": "batch-7",
+          "attribute": "python_version",
+          "value": "3.9",
+          "context": {},
+          "valid_from": "2026-01-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-7 python_version assert 3.9"
+        },
+        {
+          "entity": "batch-7",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-08-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-7 python_version assert 3.12"
+        },
+        {
+          "entity": "batch-7",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-04-01",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-7 python_version assert 3.11"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "batch-7",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "batch-7",
+          "attribute": "python_version",
+          "as_of": "2026-02-15",
+          "context": null,
+          "expected_values": [
+            "3.9"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "batch-7",
+          "attribute": "python_version",
+          "as_of": "2026-05-15",
+          "context": null,
+          "expected_values": [
+            "3.11"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "late_08",
+      "category": "late_arrivals",
+      "note": "Mid-history backfill splits earlier interval",
+      "claims": [
+        {
+          "entity": "batch-8",
+          "attribute": "python_version",
+          "value": "3.9",
+          "context": {},
+          "valid_from": "2026-01-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-8 python_version assert 3.9"
+        },
+        {
+          "entity": "batch-8",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-08-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-8 python_version assert 3.12"
+        },
+        {
+          "entity": "batch-8",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-04-01",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-8 python_version assert 3.11"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "batch-8",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "batch-8",
+          "attribute": "python_version",
+          "as_of": "2026-02-15",
+          "context": null,
+          "expected_values": [
+            "3.9"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "batch-8",
+          "attribute": "python_version",
+          "as_of": "2026-05-15",
+          "context": null,
+          "expected_values": [
+            "3.11"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "late_09",
+      "category": "late_arrivals",
+      "note": "Mid-history backfill splits earlier interval",
+      "claims": [
+        {
+          "entity": "batch-9",
+          "attribute": "python_version",
+          "value": "3.9",
+          "context": {},
+          "valid_from": "2026-01-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-9 python_version assert 3.9"
+        },
+        {
+          "entity": "batch-9",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-08-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-9 python_version assert 3.12"
+        },
+        {
+          "entity": "batch-9",
+          "attribute": "python_version",
+          "value": "3.11",
+          "context": {},
+          "valid_from": "2026-04-01",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-9 python_version assert 3.11"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "batch-9",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "batch-9",
+          "attribute": "python_version",
+          "as_of": "2026-02-15",
+          "context": null,
+          "expected_values": [
+            "3.9"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "batch-9",
+          "attribute": "python_version",
+          "as_of": "2026-05-15",
+          "context": null,
+          "expected_values": [
+            "3.11"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "late_10",
+      "category": "late_arrivals",
+      "note": "Hard case: true mid-history correction reported only by uncorroborated team_chat",
+      "claims": [
+        {
+          "entity": "batch-10",
+          "attribute": "python_version",
+          "value": "3.9",
+          "context": {},
+          "valid_from": "2026-01-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-10 python_version assert 3.9"
+        },
+        {
+          "entity": "batch-10",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-08-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-10 python_version assert 3.12"
+        },
+        {
+          "entity": "batch-10",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-04-01",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "batch-10 python_version assert 3.10"
+        }
+      ],
+      "queries": [
+        {
+          "type": "historical",
+          "entity": "batch-10",
+          "attribute": "python_version",
+          "as_of": "2026-05-15",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ret_01",
+      "category": "retractions",
+      "note": "Authoritative retraction removes current value while preserving past interval",
+      "claims": [
+        {
+          "entity": "job-1",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "job-1 python_version assert 3.10"
+        },
+        {
+          "entity": "job-1",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-05-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "retract",
+          "depends_on": [],
+          "raw_text": "job-1 python_version retract 3.10"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "job-1",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "job-1",
+          "attribute": "python_version",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ret_02",
+      "category": "retractions",
+      "note": "Authoritative retraction removes current value while preserving past interval",
+      "claims": [
+        {
+          "entity": "job-2",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "job-2 python_version assert 3.10"
+        },
+        {
+          "entity": "job-2",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-05-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "retract",
+          "depends_on": [],
+          "raw_text": "job-2 python_version retract 3.10"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "job-2",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "job-2",
+          "attribute": "python_version",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ret_03",
+      "category": "retractions",
+      "note": "Authoritative retraction removes current value while preserving past interval",
+      "claims": [
+        {
+          "entity": "job-3",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "job-3 python_version assert 3.10"
+        },
+        {
+          "entity": "job-3",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-05-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "retract",
+          "depends_on": [],
+          "raw_text": "job-3 python_version retract 3.10"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "job-3",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "job-3",
+          "attribute": "python_version",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ret_04",
+      "category": "retractions",
+      "note": "Authoritative retraction removes current value while preserving past interval",
+      "claims": [
+        {
+          "entity": "job-4",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "job-4 python_version assert 3.10"
+        },
+        {
+          "entity": "job-4",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-05-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "retract",
+          "depends_on": [],
+          "raw_text": "job-4 python_version retract 3.10"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "job-4",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "job-4",
+          "attribute": "python_version",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ret_05",
+      "category": "retractions",
+      "note": "Low-trust retraction rejected; active value preserved",
+      "claims": [
+        {
+          "entity": "job-5",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "job-5 python_version assert 3.12"
+        },
+        {
+          "entity": "job-5",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-04-01",
+          "source_id": "anonymous",
+          "certainty": 1.0,
+          "operation": "retract",
+          "depends_on": [],
+          "raw_text": "job-5 python_version retract 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "job-5",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ret_06",
+      "category": "retractions",
+      "note": "Low-trust retraction rejected; active value preserved",
+      "claims": [
+        {
+          "entity": "job-6",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "job-6 python_version assert 3.12"
+        },
+        {
+          "entity": "job-6",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-04-01",
+          "source_id": "anonymous",
+          "certainty": 1.0,
+          "operation": "retract",
+          "depends_on": [],
+          "raw_text": "job-6 python_version retract 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "job-6",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ret_07",
+      "category": "retractions",
+      "note": "Low-trust retraction rejected; active value preserved",
+      "claims": [
+        {
+          "entity": "job-7",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "job-7 python_version assert 3.12"
+        },
+        {
+          "entity": "job-7",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-04-01",
+          "source_id": "anonymous",
+          "certainty": 1.0,
+          "operation": "retract",
+          "depends_on": [],
+          "raw_text": "job-7 python_version retract 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "job-7",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ret_08",
+      "category": "retractions",
+      "note": "Retraction followed by later re-addition",
+      "claims": [
+        {
+          "entity": "job-8",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "job-8 python_version assert 3.10"
+        },
+        {
+          "entity": "job-8",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-03-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "retract",
+          "depends_on": [],
+          "raw_text": "job-8 python_version retract 3.10"
+        },
+        {
+          "entity": "job-8",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "job-8 python_version assert 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "job-8",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "job-8",
+          "attribute": "python_version",
+          "as_of": "2026-04-01",
+          "context": null,
+          "expected_values": [],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "job-8",
+          "attribute": "python_version",
+          "as_of": "2026-02-01",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ret_09",
+      "category": "retractions",
+      "note": "Retraction followed by later re-addition",
+      "claims": [
+        {
+          "entity": "job-9",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "job-9 python_version assert 3.10"
+        },
+        {
+          "entity": "job-9",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-03-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "retract",
+          "depends_on": [],
+          "raw_text": "job-9 python_version retract 3.10"
+        },
+        {
+          "entity": "job-9",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "job-9 python_version assert 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "job-9",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "job-9",
+          "attribute": "python_version",
+          "as_of": "2026-04-01",
+          "context": null,
+          "expected_values": [],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "job-9",
+          "attribute": "python_version",
+          "as_of": "2026-02-01",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "ret_10",
+      "category": "retractions",
+      "note": "Hard case: true retraction from uncorroborated team_chat against official_log",
+      "claims": [
+        {
+          "entity": "job-10",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "job-10 python_version assert 3.10"
+        },
+        {
+          "entity": "job-10",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-05-01",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "retract",
+          "depends_on": [],
+          "raw_text": "job-10 python_version retract 3.10"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "job-10",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "disp_01",
+      "category": "disputes",
+      "note": "Single medium-trust contradiction held as dispute; active value stays",
+      "claims": [
+        {
+          "entity": "edge-1",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-1 python_version assert 3.12"
+        },
+        {
+          "entity": "edge-1",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-1 python_version assert 3.13"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "edge-1",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": "3.13"
+        }
+      ]
+    },
+    {
+      "id": "disp_02",
+      "category": "disputes",
+      "note": "Single medium-trust contradiction held as dispute; active value stays",
+      "claims": [
+        {
+          "entity": "edge-2",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-2 python_version assert 3.12"
+        },
+        {
+          "entity": "edge-2",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-2 python_version assert 3.13"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "edge-2",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": "3.13"
+        }
+      ]
+    },
+    {
+      "id": "disp_03",
+      "category": "disputes",
+      "note": "Single medium-trust contradiction held as dispute; active value stays",
+      "claims": [
+        {
+          "entity": "edge-3",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-3 python_version assert 3.12"
+        },
+        {
+          "entity": "edge-3",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-3 python_version assert 3.13"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "edge-3",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": "3.13"
+        }
+      ]
+    },
+    {
+      "id": "disp_04",
+      "category": "disputes",
+      "note": "Single medium-trust contradiction held as dispute; active value stays",
+      "claims": [
+        {
+          "entity": "edge-4",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-4 python_version assert 3.12"
+        },
+        {
+          "entity": "edge-4",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-4 python_version assert 3.13"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "edge-4",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": "3.13"
+        }
+      ]
+    },
+    {
+      "id": "disp_05",
+      "category": "disputes",
+      "note": "Disputed claim promoted after second independent reliable source confirms",
+      "claims": [
+        {
+          "entity": "edge-5",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-5 python_version assert 3.12"
+        },
+        {
+          "entity": "edge-5",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-5 python_version assert 3.13"
+        },
+        {
+          "entity": "edge-5",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {},
+          "valid_from": "2026-06-02",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-5 python_version assert 3.13"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "edge-5",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.13"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "edge-5",
+          "attribute": "python_version",
+          "as_of": "2026-05-15",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "disp_06",
+      "category": "disputes",
+      "note": "Disputed claim promoted after second independent reliable source confirms",
+      "claims": [
+        {
+          "entity": "edge-6",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-6 python_version assert 3.12"
+        },
+        {
+          "entity": "edge-6",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-6 python_version assert 3.13"
+        },
+        {
+          "entity": "edge-6",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {},
+          "valid_from": "2026-06-02",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-6 python_version assert 3.13"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "edge-6",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.13"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "edge-6",
+          "attribute": "python_version",
+          "as_of": "2026-05-15",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "disp_07",
+      "category": "disputes",
+      "note": "Disputed claim promoted after second independent reliable source confirms",
+      "claims": [
+        {
+          "entity": "edge-7",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-7 python_version assert 3.12"
+        },
+        {
+          "entity": "edge-7",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-7 python_version assert 3.13"
+        },
+        {
+          "entity": "edge-7",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {},
+          "valid_from": "2026-06-02",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-7 python_version assert 3.13"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "edge-7",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.13"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "edge-7",
+          "attribute": "python_version",
+          "as_of": "2026-05-15",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "disp_08",
+      "category": "disputes",
+      "note": "Disputed claim promoted after second independent reliable source confirms",
+      "claims": [
+        {
+          "entity": "edge-8",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-8 python_version assert 3.12"
+        },
+        {
+          "entity": "edge-8",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-8 python_version assert 3.13"
+        },
+        {
+          "entity": "edge-8",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {},
+          "valid_from": "2026-06-02",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-8 python_version assert 3.13"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "edge-8",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.13"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "edge-8",
+          "attribute": "python_version",
+          "as_of": "2026-05-15",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "disp_09",
+      "category": "disputes",
+      "note": "Hard case: true update reported once in team_chat without second source",
+      "claims": [
+        {
+          "entity": "edge-9",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-9 python_version assert 3.12"
+        },
+        {
+          "entity": "edge-9",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-9 python_version assert 3.13"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "edge-9",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.13"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "disp_10",
+      "category": "disputes",
+      "note": "Hard case: true update reported once in team_chat without second source",
+      "claims": [
+        {
+          "entity": "edge-10",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-10 python_version assert 3.12"
+        },
+        {
+          "entity": "edge-10",
+          "attribute": "python_version",
+          "value": "3.13",
+          "context": {},
+          "valid_from": "2026-06-01",
+          "source_id": "team_chat",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "edge-10 python_version assert 3.13"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "edge-10",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.13"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "mv_01",
+      "category": "multi_valued",
+      "note": "Multiple packages coexist on the same host",
+      "claims": [
+        {
+          "entity": "box-1",
+          "attribute": "installed_package",
+          "value": "numpy",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-1 installed_package assert numpy"
+        },
+        {
+          "entity": "box-1",
+          "attribute": "package",
+          "value": "pandas",
+          "context": {},
+          "valid_from": "2026-01-15",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-1 package assert pandas"
+        },
+        {
+          "entity": "box-1",
+          "attribute": "installed_package",
+          "value": "fastapi",
+          "context": {},
+          "valid_from": "2026-02-01",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-1 installed_package assert fastapi"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "box-1",
+          "attribute": "installed_package",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "numpy",
+            "pandas",
+            "fastapi"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "box-1",
+          "attribute": "installed_package",
+          "as_of": "2026-01-20",
+          "context": null,
+          "expected_values": [
+            "numpy",
+            "pandas"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "mv_02",
+      "category": "multi_valued",
+      "note": "Multiple packages coexist on the same host",
+      "claims": [
+        {
+          "entity": "box-2",
+          "attribute": "installed_package",
+          "value": "numpy",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-2 installed_package assert numpy"
+        },
+        {
+          "entity": "box-2",
+          "attribute": "package",
+          "value": "pandas",
+          "context": {},
+          "valid_from": "2026-01-15",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-2 package assert pandas"
+        },
+        {
+          "entity": "box-2",
+          "attribute": "installed_package",
+          "value": "fastapi",
+          "context": {},
+          "valid_from": "2026-02-01",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-2 installed_package assert fastapi"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "box-2",
+          "attribute": "installed_package",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "numpy",
+            "pandas",
+            "fastapi"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "box-2",
+          "attribute": "installed_package",
+          "as_of": "2026-01-20",
+          "context": null,
+          "expected_values": [
+            "numpy",
+            "pandas"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "mv_03",
+      "category": "multi_valued",
+      "note": "Multiple packages coexist on the same host",
+      "claims": [
+        {
+          "entity": "box-3",
+          "attribute": "installed_package",
+          "value": "numpy",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-3 installed_package assert numpy"
+        },
+        {
+          "entity": "box-3",
+          "attribute": "package",
+          "value": "pandas",
+          "context": {},
+          "valid_from": "2026-01-15",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-3 package assert pandas"
+        },
+        {
+          "entity": "box-3",
+          "attribute": "installed_package",
+          "value": "fastapi",
+          "context": {},
+          "valid_from": "2026-02-01",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-3 installed_package assert fastapi"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "box-3",
+          "attribute": "installed_package",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "numpy",
+            "pandas",
+            "fastapi"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "box-3",
+          "attribute": "installed_package",
+          "as_of": "2026-01-20",
+          "context": null,
+          "expected_values": [
+            "numpy",
+            "pandas"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "mv_04",
+      "category": "multi_valued",
+      "note": "Multiple packages coexist on the same host",
+      "claims": [
+        {
+          "entity": "box-4",
+          "attribute": "installed_package",
+          "value": "numpy",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-4 installed_package assert numpy"
+        },
+        {
+          "entity": "box-4",
+          "attribute": "package",
+          "value": "pandas",
+          "context": {},
+          "valid_from": "2026-01-15",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-4 package assert pandas"
+        },
+        {
+          "entity": "box-4",
+          "attribute": "installed_package",
+          "value": "fastapi",
+          "context": {},
+          "valid_from": "2026-02-01",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-4 installed_package assert fastapi"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "box-4",
+          "attribute": "installed_package",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "numpy",
+            "pandas",
+            "fastapi"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "box-4",
+          "attribute": "installed_package",
+          "as_of": "2026-01-20",
+          "context": null,
+          "expected_values": [
+            "numpy",
+            "pandas"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "mv_05",
+      "category": "multi_valued",
+      "note": "Multiple packages coexist on the same host",
+      "claims": [
+        {
+          "entity": "box-5",
+          "attribute": "installed_package",
+          "value": "numpy",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-5 installed_package assert numpy"
+        },
+        {
+          "entity": "box-5",
+          "attribute": "package",
+          "value": "pandas",
+          "context": {},
+          "valid_from": "2026-01-15",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-5 package assert pandas"
+        },
+        {
+          "entity": "box-5",
+          "attribute": "installed_package",
+          "value": "fastapi",
+          "context": {},
+          "valid_from": "2026-02-01",
+          "source_id": "monitoring_agent",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-5 installed_package assert fastapi"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "box-5",
+          "attribute": "installed_package",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "numpy",
+            "pandas",
+            "fastapi"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "box-5",
+          "attribute": "installed_package",
+          "as_of": "2026-01-20",
+          "context": null,
+          "expected_values": [
+            "numpy",
+            "pandas"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "mv_06",
+      "category": "multi_valued",
+      "note": "Retracting one package preserves other coexisting packages",
+      "claims": [
+        {
+          "entity": "box-6",
+          "attribute": "installed_package",
+          "value": "flask",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-6 installed_package assert flask"
+        },
+        {
+          "entity": "box-6",
+          "attribute": "installed_package",
+          "value": "uvicorn",
+          "context": {},
+          "valid_from": "2026-01-12",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-6 installed_package assert uvicorn"
+        },
+        {
+          "entity": "box-6",
+          "attribute": "installed_package",
+          "value": "flask",
+          "context": {},
+          "valid_from": "2026-04-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "retract",
+          "depends_on": [],
+          "raw_text": "box-6 installed_package retract flask"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "box-6",
+          "attribute": "installed_package",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "uvicorn"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "box-6",
+          "attribute": "installed_package",
+          "as_of": "2026-02-01",
+          "context": null,
+          "expected_values": [
+            "flask",
+            "uvicorn"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "mv_07",
+      "category": "multi_valued",
+      "note": "Retracting one package preserves other coexisting packages",
+      "claims": [
+        {
+          "entity": "box-7",
+          "attribute": "installed_package",
+          "value": "flask",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-7 installed_package assert flask"
+        },
+        {
+          "entity": "box-7",
+          "attribute": "installed_package",
+          "value": "uvicorn",
+          "context": {},
+          "valid_from": "2026-01-12",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-7 installed_package assert uvicorn"
+        },
+        {
+          "entity": "box-7",
+          "attribute": "installed_package",
+          "value": "flask",
+          "context": {},
+          "valid_from": "2026-04-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "retract",
+          "depends_on": [],
+          "raw_text": "box-7 installed_package retract flask"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "box-7",
+          "attribute": "installed_package",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "uvicorn"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "box-7",
+          "attribute": "installed_package",
+          "as_of": "2026-02-01",
+          "context": null,
+          "expected_values": [
+            "flask",
+            "uvicorn"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "mv_08",
+      "category": "multi_valued",
+      "note": "Retracting one package preserves other coexisting packages",
+      "claims": [
+        {
+          "entity": "box-8",
+          "attribute": "installed_package",
+          "value": "flask",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-8 installed_package assert flask"
+        },
+        {
+          "entity": "box-8",
+          "attribute": "installed_package",
+          "value": "uvicorn",
+          "context": {},
+          "valid_from": "2026-01-12",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-8 installed_package assert uvicorn"
+        },
+        {
+          "entity": "box-8",
+          "attribute": "installed_package",
+          "value": "flask",
+          "context": {},
+          "valid_from": "2026-04-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "retract",
+          "depends_on": [],
+          "raw_text": "box-8 installed_package retract flask"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "box-8",
+          "attribute": "installed_package",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "uvicorn"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "box-8",
+          "attribute": "installed_package",
+          "as_of": "2026-02-01",
+          "context": null,
+          "expected_values": [
+            "flask",
+            "uvicorn"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "mv_09",
+      "category": "multi_valued",
+      "note": "Retracting one package preserves other coexisting packages",
+      "claims": [
+        {
+          "entity": "box-9",
+          "attribute": "installed_package",
+          "value": "flask",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-9 installed_package assert flask"
+        },
+        {
+          "entity": "box-9",
+          "attribute": "installed_package",
+          "value": "uvicorn",
+          "context": {},
+          "valid_from": "2026-01-12",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-9 installed_package assert uvicorn"
+        },
+        {
+          "entity": "box-9",
+          "attribute": "installed_package",
+          "value": "flask",
+          "context": {},
+          "valid_from": "2026-04-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "retract",
+          "depends_on": [],
+          "raw_text": "box-9 installed_package retract flask"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "box-9",
+          "attribute": "installed_package",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "uvicorn"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "box-9",
+          "attribute": "installed_package",
+          "as_of": "2026-02-01",
+          "context": null,
+          "expected_values": [
+            "flask",
+            "uvicorn"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "mv_10",
+      "category": "multi_valued",
+      "note": "Retracting one package preserves other coexisting packages",
+      "claims": [
+        {
+          "entity": "box-10",
+          "attribute": "installed_package",
+          "value": "flask",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-10 installed_package assert flask"
+        },
+        {
+          "entity": "box-10",
+          "attribute": "installed_package",
+          "value": "uvicorn",
+          "context": {},
+          "valid_from": "2026-01-12",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "box-10 installed_package assert uvicorn"
+        },
+        {
+          "entity": "box-10",
+          "attribute": "installed_package",
+          "value": "flask",
+          "context": {},
+          "valid_from": "2026-04-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "retract",
+          "depends_on": [],
+          "raw_text": "box-10 installed_package retract flask"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "box-10",
+          "attribute": "installed_package",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "uvicorn"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "box-10",
+          "attribute": "installed_package",
+          "as_of": "2026-02-01",
+          "context": null,
+          "expected_values": [
+            "flask",
+            "uvicorn"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "dep_01",
+      "category": "dependencies",
+      "note": "Upstream replacement and dependent update",
+      "claims": [
+        {
+          "entity": "runtime-1",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-1 python_version assert 3.10"
+        },
+        {
+          "entity": "script-1.sh",
+          "attribute": "target_python",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-12",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [
+            {
+              "entity": "runtime-1",
+              "attribute": "python_version"
+            }
+          ],
+          "raw_text": "script-1.sh target_python assert 3.10"
+        },
+        {
+          "entity": "runtime-1",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-05-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-1 python_version assert 3.12"
+        },
+        {
+          "entity": "script-1.sh",
+          "attribute": "target_python",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-05-05",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [
+            {
+              "entity": "runtime-1",
+              "attribute": "python_version"
+            }
+          ],
+          "raw_text": "script-1.sh target_python assert 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "runtime-1",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "script-1.sh",
+          "attribute": "target_python",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "script-1.sh",
+          "attribute": "target_python",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "dep_02",
+      "category": "dependencies",
+      "note": "Upstream replacement and dependent update",
+      "claims": [
+        {
+          "entity": "runtime-2",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-2 python_version assert 3.10"
+        },
+        {
+          "entity": "script-2.sh",
+          "attribute": "target_python",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-12",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [
+            {
+              "entity": "runtime-2",
+              "attribute": "python_version"
+            }
+          ],
+          "raw_text": "script-2.sh target_python assert 3.10"
+        },
+        {
+          "entity": "runtime-2",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-05-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-2 python_version assert 3.12"
+        },
+        {
+          "entity": "script-2.sh",
+          "attribute": "target_python",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-05-05",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [
+            {
+              "entity": "runtime-2",
+              "attribute": "python_version"
+            }
+          ],
+          "raw_text": "script-2.sh target_python assert 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "runtime-2",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "script-2.sh",
+          "attribute": "target_python",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "script-2.sh",
+          "attribute": "target_python",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "dep_03",
+      "category": "dependencies",
+      "note": "Upstream replacement and dependent update",
+      "claims": [
+        {
+          "entity": "runtime-3",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-3 python_version assert 3.10"
+        },
+        {
+          "entity": "script-3.sh",
+          "attribute": "target_python",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-12",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [
+            {
+              "entity": "runtime-3",
+              "attribute": "python_version"
+            }
+          ],
+          "raw_text": "script-3.sh target_python assert 3.10"
+        },
+        {
+          "entity": "runtime-3",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-05-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-3 python_version assert 3.12"
+        },
+        {
+          "entity": "script-3.sh",
+          "attribute": "target_python",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-05-05",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [
+            {
+              "entity": "runtime-3",
+              "attribute": "python_version"
+            }
+          ],
+          "raw_text": "script-3.sh target_python assert 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "runtime-3",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "script-3.sh",
+          "attribute": "target_python",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "script-3.sh",
+          "attribute": "target_python",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "dep_04",
+      "category": "dependencies",
+      "note": "Upstream replacement and dependent update",
+      "claims": [
+        {
+          "entity": "runtime-4",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-4 python_version assert 3.10"
+        },
+        {
+          "entity": "script-4.sh",
+          "attribute": "target_python",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-12",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [
+            {
+              "entity": "runtime-4",
+              "attribute": "python_version"
+            }
+          ],
+          "raw_text": "script-4.sh target_python assert 3.10"
+        },
+        {
+          "entity": "runtime-4",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-05-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-4 python_version assert 3.12"
+        },
+        {
+          "entity": "script-4.sh",
+          "attribute": "target_python",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-05-05",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [
+            {
+              "entity": "runtime-4",
+              "attribute": "python_version"
+            }
+          ],
+          "raw_text": "script-4.sh target_python assert 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "runtime-4",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "script-4.sh",
+          "attribute": "target_python",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "script-4.sh",
+          "attribute": "target_python",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "dep_05",
+      "category": "dependencies",
+      "note": "Upstream replacement and dependent update",
+      "claims": [
+        {
+          "entity": "runtime-5",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-5 python_version assert 3.10"
+        },
+        {
+          "entity": "script-5.sh",
+          "attribute": "target_python",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-12",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [
+            {
+              "entity": "runtime-5",
+              "attribute": "python_version"
+            }
+          ],
+          "raw_text": "script-5.sh target_python assert 3.10"
+        },
+        {
+          "entity": "runtime-5",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-05-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-5 python_version assert 3.12"
+        },
+        {
+          "entity": "script-5.sh",
+          "attribute": "target_python",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-05-05",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [
+            {
+              "entity": "runtime-5",
+              "attribute": "python_version"
+            }
+          ],
+          "raw_text": "script-5.sh target_python assert 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "runtime-5",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "script-5.sh",
+          "attribute": "target_python",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "script-5.sh",
+          "attribute": "target_python",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "dep_06",
+      "category": "dependencies",
+      "note": "Upstream replacement and dependent update",
+      "claims": [
+        {
+          "entity": "runtime-6",
+          "attribute": "python_version",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-6 python_version assert 3.10"
+        },
+        {
+          "entity": "script-6.sh",
+          "attribute": "target_python",
+          "value": "3.10",
+          "context": {},
+          "valid_from": "2026-01-12",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [
+            {
+              "entity": "runtime-6",
+              "attribute": "python_version"
+            }
+          ],
+          "raw_text": "script-6.sh target_python assert 3.10"
+        },
+        {
+          "entity": "runtime-6",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-05-01",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-6 python_version assert 3.12"
+        },
+        {
+          "entity": "script-6.sh",
+          "attribute": "target_python",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-05-05",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [
+            {
+              "entity": "runtime-6",
+              "attribute": "python_version"
+            }
+          ],
+          "raw_text": "script-6.sh target_python assert 3.12"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "runtime-6",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "script-6.sh",
+          "attribute": "target_python",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "script-6.sh",
+          "attribute": "target_python",
+          "as_of": "2026-03-01",
+          "context": null,
+          "expected_values": [
+            "3.10"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "dep_07",
+      "category": "dependencies",
+      "note": "Upstream refinement and transitive dependency query",
+      "claims": [
+        {
+          "entity": "runtime-7",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-7 python_version assert 3.12"
+        },
+        {
+          "entity": "script-7.sh",
+          "attribute": "target_python",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-15",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [
+            {
+              "entity": "runtime-7",
+              "attribute": "python_version"
+            }
+          ],
+          "raw_text": "script-7.sh target_python assert 3.12"
+        },
+        {
+          "entity": "runtime-7",
+          "attribute": "python_version",
+          "value": "3.12.4",
+          "context": {},
+          "valid_from": "2026-03-01",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-7 python_version assert 3.12.4"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "runtime-7",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12.4"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "script-7.sh",
+          "attribute": "target_python",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "runtime-7",
+          "attribute": "python_version",
+          "as_of": "2026-02-01",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "dep_08",
+      "category": "dependencies",
+      "note": "Upstream refinement and transitive dependency query",
+      "claims": [
+        {
+          "entity": "runtime-8",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-8 python_version assert 3.12"
+        },
+        {
+          "entity": "script-8.sh",
+          "attribute": "target_python",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-15",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [
+            {
+              "entity": "runtime-8",
+              "attribute": "python_version"
+            }
+          ],
+          "raw_text": "script-8.sh target_python assert 3.12"
+        },
+        {
+          "entity": "runtime-8",
+          "attribute": "python_version",
+          "value": "3.12.4",
+          "context": {},
+          "valid_from": "2026-03-01",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-8 python_version assert 3.12.4"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "runtime-8",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12.4"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "script-8.sh",
+          "attribute": "target_python",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "runtime-8",
+          "attribute": "python_version",
+          "as_of": "2026-02-01",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "dep_09",
+      "category": "dependencies",
+      "note": "Upstream refinement and transitive dependency query",
+      "claims": [
+        {
+          "entity": "runtime-9",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-9 python_version assert 3.12"
+        },
+        {
+          "entity": "script-9.sh",
+          "attribute": "target_python",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-15",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [
+            {
+              "entity": "runtime-9",
+              "attribute": "python_version"
+            }
+          ],
+          "raw_text": "script-9.sh target_python assert 3.12"
+        },
+        {
+          "entity": "runtime-9",
+          "attribute": "python_version",
+          "value": "3.12.4",
+          "context": {},
+          "valid_from": "2026-03-01",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-9 python_version assert 3.12.4"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "runtime-9",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12.4"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "script-9.sh",
+          "attribute": "target_python",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "runtime-9",
+          "attribute": "python_version",
+          "as_of": "2026-02-01",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    },
+    {
+      "id": "dep_10",
+      "category": "dependencies",
+      "note": "Upstream refinement and transitive dependency query",
+      "claims": [
+        {
+          "entity": "runtime-10",
+          "attribute": "python_version",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-10",
+          "source_id": "official_log",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-10 python_version assert 3.12"
+        },
+        {
+          "entity": "script-10.sh",
+          "attribute": "target_python",
+          "value": "3.12",
+          "context": {},
+          "valid_from": "2026-01-15",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [
+            {
+              "entity": "runtime-10",
+              "attribute": "python_version"
+            }
+          ],
+          "raw_text": "script-10.sh target_python assert 3.12"
+        },
+        {
+          "entity": "runtime-10",
+          "attribute": "python_version",
+          "value": "3.12.4",
+          "context": {},
+          "valid_from": "2026-03-01",
+          "source_id": "engineer",
+          "certainty": 1.0,
+          "operation": "assert",
+          "depends_on": [],
+          "raw_text": "runtime-10 python_version assert 3.12.4"
+        }
+      ],
+      "queries": [
+        {
+          "type": "current",
+          "entity": "runtime-10",
+          "attribute": "python_version",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12.4"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "current",
+          "entity": "script-10.sh",
+          "attribute": "target_python",
+          "as_of": null,
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        },
+        {
+          "type": "historical",
+          "entity": "runtime-10",
+          "attribute": "python_version",
+          "as_of": "2026-02-01",
+          "context": null,
+          "expected_values": [
+            "3.12"
+          ],
+          "false_low_trust_value": null
+        }
+      ]
+    }
+  ]
+}

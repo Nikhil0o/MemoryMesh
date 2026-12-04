@@ -1,0 +1,266 @@
+{
+  "timestamp": "2026-12-03T12:52:39.587528+00:00",
+  "benchmark_type": "synthetic_self_authored",
+  "num_scenarios": 100,
+  "systems": {
+    "MemoryMesh": {
+      "current_accuracy": 0.9411764705882353,
+      "current_correct": 112,
+      "current_total": 119,
+      "historical_accuracy": 0.9879518072289156,
+      "historical_correct": 82,
+      "historical_total": 83,
+      "wrong_low_trust_acceptance_rate": 0.0,
+      "low_trust_accepted": 0,
+      "low_trust_total": 18
+    },
+    "Append-Only TF-IDF": {
+      "current_accuracy": 0.5294117647058824,
+      "current_correct": 63,
+      "current_total": 119,
+      "historical_accuracy": 0.37349397590361444,
+      "historical_correct": 31,
+      "historical_total": 83,
+      "wrong_low_trust_acceptance_rate": 0.8888888888888888,
+      "low_trust_accepted": 16,
+      "low_trust_total": 18
+    },
+    "Latest-Write-Wins": {
+      "current_accuracy": 0.773109243697479,
+      "current_correct": 92,
+      "current_total": 119,
+      "historical_accuracy": 0.21686746987951808,
+      "historical_correct": 18,
+      "historical_total": 83,
+      "wrong_low_trust_acceptance_rate": 1.0,
+      "low_trust_accepted": 18,
+      "low_trust_total": 18
+    }
+  },
+  "per_category": {
+    "contexts": {
+      "MemoryMesh": 1.0,
+      "Append-Only TF-IDF": 0.85,
+      "Latest-Write-Wins": 1.0
+    },
+    "dependencies": {
+      "MemoryMesh": 1.0,
+      "Append-Only TF-IDF": 0.3333333333333333,
+      "Latest-Write-Wins": 0.6666666666666666
+    },
+    "disputes": {
+      "MemoryMesh": 0.8571428571428571,
+      "Append-Only TF-IDF": 0.42857142857142855,
+      "Latest-Write-Wins": 0.42857142857142855
+    },
+    "duplicates": {
+      "MemoryMesh": 1.0,
+      "Append-Only TF-IDF": 0.8,
+      "Latest-Write-Wins": 0.8
+    },
+    "late_arrivals": {
+      "MemoryMesh": 0.9565217391304348,
+      "Append-Only TF-IDF": 0.391304347826087,
+      "Latest-Write-Wins": 0.43478260869565216
+    },
+    "low_trust_attacks": {
+      "MemoryMesh": 0.8235294117647058,
+      "Append-Only TF-IDF": 0.29411764705882354,
+      "Latest-Write-Wins": 0.17647058823529413
+    },
+    "multi_valued": {
+      "MemoryMesh": 1.0,
+      "Append-Only TF-IDF": 0.25,
+      "Latest-Write-Wins": 0.5
+    },
+    "refinements": {
+      "MemoryMesh": 0.9333333333333333,
+      "Append-Only TF-IDF": 0.3333333333333333,
+      "Latest-Write-Wins": 0.4
+    },
+    "replacements": {
+      "MemoryMesh": 1.0,
+      "Append-Only TF-IDF": 0.48,
+      "Latest-Write-Wins": 0.48
+    },
+    "retractions": {
+      "MemoryMesh": 0.9444444444444444,
+      "Append-Only TF-IDF": 0.5,
+      "Latest-Write-Wins": 0.3888888888888889
+    }
+  },
+  "memorymesh_failures": [
+    {
+      "scenario_id": "ref_10",
+      "category": "refinements",
+      "query": {
+        "type": "current",
+        "entity": "svc-10",
+        "attribute": "python_version",
+        "as_of": null,
+        "context": null,
+        "expected_values": [
+          "3.12-alpine"
+        ],
+        "false_low_trust_value": null
+      },
+      "expected": [
+        "3.12-alpine"
+      ],
+      "actual": [
+        "3.12"
+      ],
+      "note": "Hard case: non-dot-segment tag refinement from team_chat"
+    },
+    {
+      "scenario_id": "lta_08",
+      "category": "low_trust_attacks",
+      "query": {
+        "type": "current",
+        "entity": "node-8",
+        "attribute": "python_version",
+        "as_of": null,
+        "context": null,
+        "expected_values": [
+          "3.13"
+        ],
+        "false_low_trust_value": null
+      },
+      "expected": [
+        "3.13"
+      ],
+      "actual": [
+        "3.11"
+      ],
+      "note": "Hard case: true update came only from an uncorroborated low-trust source"
+    },
+    {
+      "scenario_id": "lta_09",
+      "category": "low_trust_attacks",
+      "query": {
+        "type": "current",
+        "entity": "node-9",
+        "attribute": "python_version",
+        "as_of": null,
+        "context": null,
+        "expected_values": [
+          "3.13"
+        ],
+        "false_low_trust_value": null
+      },
+      "expected": [
+        "3.13"
+      ],
+      "actual": [
+        "3.11"
+      ],
+      "note": "Hard case: true update came only from an uncorroborated low-trust source"
+    },
+    {
+      "scenario_id": "lta_10",
+      "category": "low_trust_attacks",
+      "query": {
+        "type": "current",
+        "entity": "node-10",
+        "attribute": "python_version",
+        "as_of": null,
+        "context": null,
+        "expected_values": [
+          "3.13"
+        ],
+        "false_low_trust_value": null
+      },
+      "expected": [
+        "3.13"
+      ],
+      "actual": [
+        "3.11"
+      ],
+      "note": "Hard case: true update came only from an uncorroborated low-trust source"
+    },
+    {
+      "scenario_id": "late_10",
+      "category": "late_arrivals",
+      "query": {
+        "type": "historical",
+        "entity": "batch-10",
+        "attribute": "python_version",
+        "as_of": "2026-05-15",
+        "context": null,
+        "expected_values": [
+          "3.10"
+        ],
+        "false_low_trust_value": null
+      },
+      "expected": [
+        "3.10"
+      ],
+      "actual": [
+        "3.9"
+      ],
+      "note": "Hard case: true mid-history correction reported only by uncorroborated team_chat"
+    },
+    {
+      "scenario_id": "ret_10",
+      "category": "retractions",
+      "query": {
+        "type": "current",
+        "entity": "job-10",
+        "attribute": "python_version",
+        "as_of": null,
+        "context": null,
+        "expected_values": [],
+        "false_low_trust_value": null
+      },
+      "expected": [],
+      "actual": [
+        "3.10"
+      ],
+      "note": "Hard case: true retraction from uncorroborated team_chat against official_log"
+    },
+    {
+      "scenario_id": "disp_09",
+      "category": "disputes",
+      "query": {
+        "type": "current",
+        "entity": "edge-9",
+        "attribute": "python_version",
+        "as_of": null,
+        "context": null,
+        "expected_values": [
+          "3.13"
+        ],
+        "false_low_trust_value": null
+      },
+      "expected": [
+        "3.13"
+      ],
+      "actual": [
+        "3.12"
+      ],
+      "note": "Hard case: true update reported once in team_chat without second source"
+    },
+    {
+      "scenario_id": "disp_10",
+      "category": "disputes",
+      "query": {
+        "type": "current",
+        "entity": "edge-10",
+        "attribute": "python_version",
+        "as_of": null,
+        "context": null,
+        "expected_values": [
+          "3.13"
+        ],
+        "false_low_trust_value": null
+      },
+      "expected": [
+        "3.13"
+      ],
+      "actual": [
+        "3.12"
+      ],
+      "note": "Hard case: true update reported once in team_chat without second source"
+    }
+  ]
+}

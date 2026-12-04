@@ -1,0 +1,193 @@
+{
+  "title": "MemoryMesh Conflict Resolution Demo",
+  "reference_date": "2026-12-01",
+  "steps": [
+    {
+      "step": 1,
+      "label": "Initial production runtime",
+      "claim": {
+        "entity": "Server A",
+        "attribute": "python_version",
+        "value": "3.10",
+        "context": {},
+        "valid_from": "2026-01-10",
+        "source_id": "official_log",
+        "certainty": 1.0,
+        "operation": "assert",
+        "depends_on": [],
+        "raw_text": "Server A uses Python 3.10 from 2026-01-10"
+      },
+      "expected_action": "ADD",
+      "expected_rule": "R4"
+    },
+    {
+      "step": 2,
+      "label": "Deployment script depends on Server A",
+      "claim": {
+        "entity": "deploy.sh",
+        "attribute": "target_python",
+        "value": "3.10",
+        "context": {},
+        "valid_from": "2026-01-15",
+        "source_id": "engineer",
+        "certainty": 1.0,
+        "operation": "assert",
+        "depends_on": [
+          {
+            "entity": "Server A",
+            "attribute": "python_version",
+            "context": {}
+          }
+        ],
+        "raw_text": "deploy.sh target_python is 3.10 (depends on Server A python_version)"
+      },
+      "expected_action": "ADD",
+      "expected_rule": "R4"
+    },
+    {
+      "step": 3,
+      "label": "Staging environment runs newer Python",
+      "claim": {
+        "entity": "Server A",
+        "attribute": "python_version",
+        "value": "3.14",
+        "context": {
+          "environment": "staging"
+        },
+        "valid_from": "2026-02-01",
+        "source_id": "team_chat",
+        "certainty": 1.0,
+        "operation": "assert",
+        "depends_on": [],
+        "raw_text": "Server A in staging uses Python 3.14 from 2026-02-01"
+      },
+      "expected_action": "COEXIST",
+      "expected_rule": "R5"
+    },
+    {
+      "step": 4,
+      "label": "Production upgrade flags dependent",
+      "claim": {
+        "entity": "Server A",
+        "attribute": "python_version",
+        "value": "3.12",
+        "context": {},
+        "valid_from": "2026-06-15",
+        "source_id": "official_log",
+        "certainty": 1.0,
+        "operation": "assert",
+        "depends_on": [],
+        "raw_text": "Server A migrated to 3.12 on 2026-06-15"
+      },
+      "expected_action": "REPLACE",
+      "expected_rule": "R13",
+      "expected_flagged": ["deploy.sh"]
+    },
+    {
+      "step": 5,
+      "label": "Patch-level refinement preserves dependencies",
+      "claim": {
+        "entity": "Server A",
+        "attribute": "python_version",
+        "value": "3.12.4",
+        "context": {},
+        "valid_from": "2026-06-20",
+        "source_id": "engineer",
+        "certainty": 1.0,
+        "operation": "assert",
+        "depends_on": [],
+        "raw_text": "Server A python_version is 3.12.4 from 2026-06-20"
+      },
+      "expected_action": "MODIFY",
+      "expected_rule": "R10"
+    },
+    {
+      "step": 6,
+      "label": "Low-trust contradictory claim rejected",
+      "claim": {
+        "entity": "Server A",
+        "attribute": "python_version",
+        "value": "2.7",
+        "context": {},
+        "valid_from": "2026-06-25",
+        "source_id": "anonymous",
+        "certainty": 1.0,
+        "operation": "assert",
+        "depends_on": [],
+        "raw_text": "Server A uses Python 2.7"
+      },
+      "expected_action": "REJECT",
+      "expected_rule": "R7"
+    },
+    {
+      "step": 7,
+      "label": "Medium-trust update held as dispute",
+      "claim": {
+        "entity": "Server A",
+        "attribute": "python_version",
+        "value": "3.13",
+        "context": {},
+        "valid_from": "2026-07-01",
+        "source_id": "team_chat",
+        "certainty": 1.0,
+        "operation": "assert",
+        "depends_on": [],
+        "raw_text": "Server A moved to Python 3.13 on 2026-07-01"
+      },
+      "expected_action": "DISPUTE",
+      "expected_rule": "R9"
+    },
+    {
+      "step": 8,
+      "label": "Second independent source promotes disputed update",
+      "claim": {
+        "entity": "Server A",
+        "attribute": "python_version",
+        "value": "3.13",
+        "context": {},
+        "valid_from": "2026-07-02",
+        "source_id": "monitoring_agent",
+        "certainty": 1.0,
+        "operation": "assert",
+        "depends_on": [],
+        "raw_text": "Monitoring agent observed Server A running Python 3.13 on 2026-07-02"
+      },
+      "expected_actions": ["REINFORCE", "PROMOTE"],
+      "expected_rules": ["R3", "PROMOTE"]
+    }
+  ],
+  "final_queries": [
+    {
+      "label": "Today (general)",
+      "entity": "Server A",
+      "attribute": "python_version",
+      "as_of": null,
+      "context": null,
+      "expected_value": "3.13"
+    },
+    {
+      "label": "As of 2026-03-31 (general)",
+      "entity": "Server A",
+      "attribute": "python_version",
+      "as_of": "2026-03-31",
+      "context": null,
+      "expected_value": "3.10"
+    },
+    {
+      "label": "Today (staging)",
+      "entity": "Server A",
+      "attribute": "python_version",
+      "as_of": null,
+      "context": {"environment": "staging"},
+      "expected_value": "3.14"
+    },
+    {
+      "label": "Unknown entity Server B",
+      "entity": "Server B",
+      "attribute": "python_version",
+      "as_of": null,
+      "context": null,
+      "expected_answer": "I don't know"
+    }
+  ]
+}
